@@ -1,4 +1,4 @@
-
+steal a brainrot Scripts new is the best steal a brainrot Script, featuring auto-sell and one-hit kill. Safe and powerful for all your needs.
 
 
 
